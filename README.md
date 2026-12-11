@@ -1,3 +1,16 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktalk-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktalk-wordmark-light.svg" alt="WorkTalk" height="56"></picture>
+
+**사내 게시판 — 게시글·댓글 서비스**
+
+<a href="https://github.com/chanho4702"><img src="https://img.shields.io/badge/part_of-Work-8FAEFF?style=flat-square&labelColor=121826" alt="part of Work"></a>
+<img src="https://img.shields.io/badge/WorkTalk-backend-4F63D8?style=flat-square&labelColor=121826" alt="WorkTalk backend">
+
+</div>
+
+---
+
 # board-service
 
 [![CI](https://github.com/chanho4702/backend-server/actions/workflows/ci.yml/badge.svg)](https://github.com/chanho4702/backend-server/actions/workflows/ci.yml)
